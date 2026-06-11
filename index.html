@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Circle Home</title>
+</head>
+<body class="bg-dark text-white">
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar Nav -->
+            <nav class="col-md-3">...</nav>
+            
+            <!-- Main Feed -->
+            <main class="col-md-6">
+                <textarea id="postInput" class="form-control mb-2" placeholder="What is happening!!"></textarea>
+                <button onclick="createPost()" class="btn btn-success">Post</button>
+                <div id="feedContainer"></div>
+            </main>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
